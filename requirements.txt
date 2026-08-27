@@ -1,0 +1,11 @@
+# Core app
+streamlit>=1.30.0
+
+# Resume (PDF) parsing
+pdfplumber>=0.10.0      # text-based PDF extraction
+pymupdf>=1.23.0         # renders pages to images for OCR fallback (imported as `fitz`)
+pytesseract>=0.3.10     # OCR wrapper (requires the Tesseract engine installed separately -- see README)
+pillow>=10.0.0          # image handling for OCR
+
+# GitHub / LeetCode analysis
+requests>=2.31.0
